@@ -47,7 +47,7 @@ Automated Google Trends pipeline with Prophet forecasting · live Streamlit dash
 
 ## Currently Building
 
-**[Dawnly](https://saayed.me/dawnly)** — Daily top-10 global news digest
+**[Dawnly](https://saayedalam.me/dawnly)** — Daily top-10 global news digest
 Automated pipeline using feedparser · sentence-transformers · DBSCAN clustering · Claude AI · GitHub Actions
 
 ---
