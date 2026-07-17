@@ -1,62 +1,33 @@
 # Saayed Alam
 
-Data Analyst based in Toronto · transitioning into Analytics Engineering · open to remote
+Data Analyst in Toronto with 4+ years across market research, data analysis, and risk operations, including 2.5 years as a Data Analyst at Ipsos. I focus on reporting, data quality, KPI analysis, and turning validated data into clear, decision-ready outputs.
 
-[saayedalam.me](https://saayedalam.me) · [LinkedIn](https://linkedin.com/in/saayedalam)
+[Portfolio](https://saayedalam.me) · [LinkedIn](https://linkedin.com/in/saayedalam)
 
----
+## Core strengths
 
-## Stack
+- **Analysis & reporting:** SQL, Excel, SPSS, data validation, KPI reporting, analytical storytelling
+- **BI & workflow:** Power BI, Tableau, dbt, BigQuery, Git/GitHub
+- **Supporting tools:** Python (Pandas), Jupyter, LightGBM, SHAP
 
-**SQL & Databases**
-`SQL` `PostgreSQL` `BigQuery` `Window Functions` `CTEs`
+## Selected projects
 
-**BI & Visualization**
-`Tableau` `Power BI` `Streamlit`
+### [Fintech Analytics Engineering Platform](https://saayedalam.me/fintech-ae)
 
-**Python & ML**
-`Python` `Pandas` `NumPy` `LightGBM` `SHAP` `Prophet` `Scikit-learn`
+Self-directed dbt Cloud, BigQuery, and Power BI workflow that transforms historical Freddie Mac and FRED snapshots into three BI-ready marts. Includes 8 documented dbt models and 24 passing tests.
 
-**Analytics Engineering**
-`dbt Cloud` `ELT Pipelines` `Dimensional Modeling` `Data Quality Testing`
+### [CMS Hospital SQL Analysis](https://saayedalam.me/hospital-sql)
 
-**Workflow**
-`GitHub` `JupyterLab` `Excel`
+28 PostgreSQL queries and a Tableau story examining facility characteristics, quality ratings, ownership, and reported emergency services in a Medicare hospital dataset.
 
----
+### [Interpretable Credit Risk Scoring](https://saayedalam.me/credit-risk)
 
-## Featured Projects
+Decision-support prototype across 300K+ applications using LightGBM, threshold evaluation, and SHAP explanations to make model behaviour reviewable.
 
-**[Interpretable Credit Risk Scoring](https://saayedalam.me/credit-risk)**
-LightGBM + SHAP pipeline predicting loan default risk across 300K+ applicants · Tableau dashboard for risk teams
-`LightGBM` `SHAP` `Python` `Tableau` `Optuna`
+### [Dawnly](https://saayedalam.me/dawnly)
 
-**[Fintech Analytics Engineering Platform](https://saayedalam.me/fintech-ae)**
-End-to-end dbt Cloud + BigQuery platform for U.S. mortgage delinquency monitoring · 8 models · 24 tests passing
-`dbt Cloud` `BigQuery` `Power BI` `ELT` `Dimensional Modeling`
-
-**[Medicare Hospital SQL Analysis](https://saayedalam.me/hospital-sql)**
-28-query PostgreSQL analysis of 6,000+ Medicare hospitals · Tableau story for non-technical stakeholders
-`SQL` `PostgreSQL` `Tableau` `Window Functions` `CTEs`
-
-**[Meditation Trend Pulse](https://saayedalam.me/meditation-trends)**
-Automated Google Trends pipeline with Prophet forecasting · live Streamlit dashboard · daily updates
-`Python` `Prophet` `Streamlit` `PyTrends` `Automation`
+Self-directed news product that aggregates and clusters global coverage into a daily, ranked digest.
 
 ---
 
-## Currently Building
-
-**[Dawnly](https://saayedalam.me/dawnly)** — Daily top-10 global news digest
-Automated pipeline using feedparser · sentence-transformers · DBSCAN clustering · Claude AI · GitHub Actions
-
----
-
-## GitHub Stats
-
-![Saayed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=saayedalam&show_icons=true&hide_border=true&theme=github_dark&hide_title=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saayedalam&layout=compact&hide_border=true&theme=github_dark&langs_count=6)
-
----
-
-*Toronto · Open to Remote · saayedalam@gmail.com*
+Toronto, ON · [saayedalam@gmail.com](mailto:saayedalam@gmail.com)
